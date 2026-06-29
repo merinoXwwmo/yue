@@ -1,0 +1,37 @@
+<!-- @dsCard group="Type" viewport="700x250" name="Font Families" subtitle="Graced Script (wordmark) · Josefin Sans (headings + body) · Gambetta small-caps (labels)" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 26px 28px; background: #fff; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; align-items: start; }
+  .name { font-family: var(--font-label); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px; }
+  .spec { line-height: 1; color: var(--text-primary); }
+  .script { font-family: var(--font-wordmark); font-size: 60px; }
+  .serif { font-family: var(--font-serif); font-weight: 700; font-size: 52px; letter-spacing: -.02em; }
+  .sans { font-family: var(--font-sans); font-weight: 600; font-size: 40px; letter-spacing: .04em; }
+  .row { font-family: var(--font-label); font-size: 11px; letter-spacing: .04em; color: var(--text-secondary); margin-top: 14px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="grid">
+  <div>
+    <div class="name">Graced Script · Wordmark</div>
+    <div class="spec script">yùe</div>
+    <div class="row">Signature · logo only</div>
+  </div>
+  <div>
+    <div class="name">Josefin Sans · Headings + body</div>
+    <div class="spec sans">Aa Gg</div>
+    <div class="row">Geometric sans · 100 – 700</div>
+  </div>
+  <div>
+    <div class="name">Gambetta · Labels</div>
+    <div class="spec serif" style="font-variant-caps:small-caps;text-transform:lowercase;font-weight:400;font-size:40px;letter-spacing:.06em">Small Caps</div>
+    <div class="row">Serif small-caps</div>
+  </div>
+</div>
+</body>
+</html>

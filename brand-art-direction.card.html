@@ -1,0 +1,87 @@
+<!-- @dsCard group="Brand" viewport="1120x1180" name="Art Direction" subtitle="The photographic world — origin, making, studio, life. Natural light, low contrast, muted neutrals." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 38px 44px 44px; background: #fff; font-family: var(--font-body); color: var(--text-primary); }
+  .head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: end; padding-bottom: 26px; border-bottom: 1px solid var(--border-default); }
+  .eb { font-family: var(--font-label); font-variant-caps: small-caps; letter-spacing: .14em; font-size: 14px; color: var(--accent); margin: 0 0 10px; }
+  h1 { font-family: var(--font-heading); font-weight: 300; font-size: 46px; line-height: 1.04; letter-spacing: -.02em; margin: 0; }
+  .lede { font-size: 15px; line-height: 1.65; color: var(--text-secondary); margin: 0 0 14px; max-width: 46ch; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: var(--font-label); font-variant-caps: small-caps; letter-spacing: .05em; font-size: 12px; color: var(--text-secondary); border: 1px solid var(--border-default); padding: 4px 11px; }
+
+  .section { margin-top: 30px; }
+  .slabel { display: flex; align-items: baseline; gap: 14px; margin-bottom: 12px; }
+  .slabel .n { font-family: var(--font-label); font-variant-caps: small-caps; letter-spacing: .1em; font-size: 16px; color: var(--text-primary); }
+  .slabel .d { font-size: 12px; color: var(--text-muted); }
+  .slabel .line { flex: 1; height: 1px; background: var(--border-subtle); }
+
+  .row { display: grid; gap: 14px; }
+  .row img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  figure { margin: 0; position: relative; overflow: hidden; }
+  figure figcaption { position: absolute; left: 12px; bottom: 11px; font-family: var(--font-label); font-variant-caps: small-caps; letter-spacing: .05em; font-size: 12px; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
+
+  .origin { grid-template-columns: 1.7fr 1fr 1fr 1fr; height: 232px; }
+  .making { grid-template-columns: 1.5fr 1fr 1.5fr; height: 224px; }
+  .macro { display: grid; grid-template-columns: 1fr 2fr; gap: 34px; margin-top: 30px; }
+  .studio { grid-template-columns: 1fr; height: 300px; }
+  .life { grid-template-columns: 1fr 1fr; height: 300px; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div>
+      <p class="eb">Art direction</p>
+      <h1>The photographic world.</h1>
+    </div>
+    <div>
+      <p class="lede">One honest fibre, followed from paddock to wardrobe. Natural light only, low contrast, muted neutrals — documentary process work in black &amp; white, life and landscape in warm colour. Never staged, never glossy.</p>
+      <div class="tags">
+        <span class="tag">Natural light</span>
+        <span class="tag">Low contrast</span>
+        <span class="tag">Muted neutrals</span>
+        <span class="tag">Documentary B&amp;W</span>
+        <span class="tag">Negative space</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel"><span class="n">Origin</span><span class="d">The fibre &amp; the place — Western Australia</span><span class="line"></span></div>
+    <div class="row origin">
+      <figure><img src="../assets/images/ad-origin-flock.jpg" alt="Flock at golden hour" /><figcaption>The flock</figcaption></figure>
+      <figure><img src="../assets/images/ad-origin-coast.jpg" alt="Coastal scrub" /><figcaption>The coast</figcaption></figure>
+      <figure><img src="../assets/images/ad-origin-grass.jpg" alt="Field of grass" /><figcaption>The field</figcaption></figure>
+      <figure><img src="../assets/images/ad-origin-eucalypt.jpg" alt="Eucalypt at dusk" /><figcaption>The gum</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel"><span class="n">Making</span><span class="d">Process, told plainly — spinning, dyeing, coning</span><span class="line"></span></div>
+    <div class="row making">
+      <figure><img src="../assets/images/ad-making-spinning.jpg" alt="Spinning frame" /><figcaption>Spinning</figcaption></figure>
+      <figure><img src="../assets/images/ad-making-yarn.jpg" alt="Dyed yarn" /><figcaption>Dyeing</figcaption></figure>
+      <figure><img src="../assets/images/ad-studio-rail.jpg" alt="Finished knitwear on the rail" /><figcaption>Finishing</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="macro">
+    <div class="section" style="margin-top:0">
+      <div class="slabel"><span class="n">Studio</span><span class="line"></span></div>
+      <div class="row studio">
+        <figure><img src="../assets/images/ad-studio-rail.jpg" alt="Garments on a rail" /><figcaption>On the rail</figcaption></figure>
+      </div>
+    </div>
+    <div class="section" style="margin-top:0">
+      <div class="slabel"><span class="n">Worn &amp; cared for</span><span class="line"></span></div>
+      <div class="row life">
+        <figure><img src="../assets/images/ad-life-venice.jpg" alt="Laundry drying outdoors" /><figcaption>Aired, not stored</figcaption></figure>
+        <figure><img src="../assets/images/ad-life-golden.jpg" alt="Laundry in golden light" /><figcaption>Worn well</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
